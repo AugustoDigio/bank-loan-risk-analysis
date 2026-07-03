@@ -1,0 +1,9 @@
+# Datos pesados (opcional, si el CSV original es grande)
+data/raw/*.csv
+
+# Archivos temporales de Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
